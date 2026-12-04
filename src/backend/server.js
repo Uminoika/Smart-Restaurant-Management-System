@@ -1,8 +1,3 @@
-app.use('/api/orders', require('./routes/orderRoutes'));
-app.use('/api/reservations', require('./routes/reservationRoutes'));
-app.use('/api/admin', require('./routes/adminRoutes'));
-app.use('/api/ai', require('./routes/aiRoutes'));
-
 require('dotenv').config();
 const express = require('express');
 const cors = require('cors');
@@ -38,6 +33,8 @@ app.use('/api/users', require('./routes/userRoutes'));
 app.use('/api/menu', require('./routes/menuRoutes'));
 app.use('/api/orders', require('./routes/orderRoutes'));
 app.use('/api/reservations', require('./routes/reservationRoutes'));
+app.use('/api/admin', require('./routes/adminRoutes'));
+app.use('/api/ai', require('./routes/aiRoutes'));
 
 app.get('/api/health', (_req, res) => {
     res.json({ status: 'ok' });
